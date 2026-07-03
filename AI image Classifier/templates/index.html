@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>AI Image Classifier</title>
+
+<style>
+body{
+    font-family:Arial;
+    background:#f4f7fb;
+    text-align:center;
+    margin-top:60px;
+}
+
+.container{
+    width:420px;
+    margin:auto;
+    background:white;
+    padding:30px;
+    border-radius:12px;
+    box-shadow:0 0 10px lightgray;
+}
+
+button{
+    background:#0066ff;
+    color:white;
+    border:none;
+    padding:12px 20px;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#004ecc;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>AI Image Classifier</h2>
+
+<form action="/predict" method="POST" enctype="multipart/form-data">
+
+<input type="file" name="image" required>
+
+<br><br>
+
+<button type="submit">
+Upload & Predict
+</button>
+
+</form>
+
+</div>
+
+</body>
+</html>
